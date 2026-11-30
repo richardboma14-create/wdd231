@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover the attractions, landmarks, culture, and places of interest in Port Harcourt, Rivers State, Nigeria.">
+
+    <meta name="author" content="Boma Richards Ojugba">
+
+    <title>Discover | Port Harcourt Chamber of Commerce</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Discover Port Harcourt | Port Harcourt Chamber of Commerce">
+    <meta property="og:description" content="Explore the landmarks, attractions, culture, and destinations of Port Harcourt, Nigeria.">
+    <meta property="og:image" content="https://richardboma14-create.github.io/wdd231/chamber/images/port-harcourt-hero.webp">
+    <meta property="og:url" content="https://richardboma14-create.github.io/wdd231/chamber/discover.html">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- Discover Page JavaScript -->
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">PH</span>
+                <span class="brand-name">
+                    Port Harcourt
+                    <strong>Chamber of Commerce</strong>
+                </span>
+            </a>
+
+            <button id="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-nav">
+                <a href="index.html">Home</a>
+                <a href="discover.html" class="active" aria-current="page">Discover</a>
+                <a href="directory.html">Directory</a>
+                <a href="join.html">Join</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="discover-intro">
+            <h1>Discover Port Harcourt</h1>
+
+            <p>
+                Explore the landmarks, culture, recreational
+                destinations, and natural attractions that make
+                Port Harcourt and Rivers State a remarkable place
+                to live, visit, and do business.
+            </p>
+        </section>
+
+        <!-- VISITOR MESSAGE -->
+        <div class="visitor-message" aria-live="polite">
+            <p id="visit-message">
+                Welcome! Let us know if you have any questions.
+            </p>
+        </div>
+
+        <!-- DISCOVER CARDS -->
+        <section class="discover-section">
+            <h2>Places of Interest</h2>
+
+            <div id="discover-container" class="discover-grid">
+                <p>Loading places of interest...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <h2>Port Harcourt Chamber of Commerce</h2>
+            <p>Port Harcourt, Rivers State, Nigeria</p>
+            <p>Email: info@phchamber.org</p>
+            <p>Phone: +234 800 000 0000</p>
+        </div>
+
+        <div class="footer-social">
+            <!-- Social media links will be added later -->
+        </div>
+
+        <div class="footer-development">
+            <p>WDD 231 Class Project</p>
+            <p>Boma Richards Ojugba</p>
+            <p>&copy; <span id="current-year"></span> Port Harcourt Chamber of Commerce</p>
+            <p>Last Modification: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -639,3 +639,154 @@ dialog li {
 .thankyou-link:hover {
     background-color: #10334e;
 }
+/* ==============================
+   DISCOVER PAGE
+   MOBILE LAYOUT: 320px–640px
+================================= */
+
+.discover-intro {
+    text-align: center;
+    margin: 1rem auto 2rem;
+    max-width: 800px;
+}
+
+.discover-intro h1 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.discover-intro p {
+    line-height: 1.7;
+}
+
+.visitor-message {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem;
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 6px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.visitor-message p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.discover-section > h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* DISCOVER GRID */
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "park"
+        "beach"
+        "culture"
+        "pleasure"
+        "zoo"
+        "stadium"
+        "bonny"
+        "finima";
+    gap: 1.5rem;
+}
+
+/* DISCOVER CARDS */
+
+.discover-card {
+    background-color: var(--white);
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.discover-card:nth-child(1) {
+    grid-area: park;
+}
+
+.discover-card:nth-child(2) {
+    grid-area: beach;
+}
+
+.discover-card:nth-child(3) {
+    grid-area: culture;
+}
+
+.discover-card:nth-child(4) {
+    grid-area: pleasure;
+}
+
+.discover-card:nth-child(5) {
+    grid-area: zoo;
+}
+
+.discover-card:nth-child(6) {
+    grid-area: stadium;
+}
+
+.discover-card:nth-child(7) {
+    grid-area: bonny;
+}
+
+.discover-card:nth-child(8) {
+    grid-area: finima;
+}
+
+.discover-card h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
+}
+
+.discover-card figure {
+    margin: 0 0 1rem;
+}
+
+.discover-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.discover-card address {
+    font-size: 0.85rem;
+    font-style: normal;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+.discover-card p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0.7rem 0 1rem;
+}
+
+.discover-card button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 5px;
+    padding: 0.75rem 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.discover-card button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
