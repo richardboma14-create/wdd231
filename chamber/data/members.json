@@ -16,7 +16,7 @@
     "phone": "+234 000 000 0002",
     "email": "info@example.com",
     "website": "https://example.com",
-    "image": "hotel.jpg",
+    "image": "hotel.webp",
     "membershipLevel": 2,
     "description": "Comfortable accommodation and hospitality services.",
     "category": "Hospitality"
@@ -27,7 +27,7 @@
     "phone": "+234 000 000 0003",
     "email": "info@example.com",
     "website": "https://example.com",
-    "image": "food.jpg",
+    "image": "food.webp",
     "membershipLevel": 3,
     "description": "Food production, catering, and local food distribution.",
     "category": "Food"
@@ -38,7 +38,7 @@
     "phone": "+234 000 000 0004",
     "email": "info@example.com",
     "website": "https://example.com",
-    "image": "energy.jpg",
+    "image": "energy.webp",
     "membershipLevel": 2,
     "description": "Energy support, equipment supply, and technical services.",
     "category": "Energy"
@@ -49,7 +49,7 @@
     "phone": "+234 000 000 0005",
     "email": "info@example.com",
     "website": "https://example.com",
-    "image": "academy.jpg",
+    "image": "academy.webp",
     "membershipLevel": 1,
     "description": "Educational services and professional development.",
     "category": "Education"
@@ -60,7 +60,7 @@
     "phone": "+234 000 000 0006",
     "email": "info@example.com",
     "website": "https://example.com",
-    "image": "property.jpg",
+    "image": "property.webp",
     "membershipLevel": 1,
     "description": "Property sales, rentals, and real estate management.",
     "category": "Real Estate"
@@ -71,7 +71,7 @@
     "phone": "+234 000 000 0007",
     "email": "info@example.com",
     "website": "https://example.com",
-    "image": "logistics.jpg",
+    "image": "logistics.webp",
     "membershipLevel": 2,
     "description": "Transportation, delivery, and supply-chain services.",
     "category": "Logistics"

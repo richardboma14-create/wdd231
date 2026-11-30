@@ -1,7 +1,6 @@
 // ======================================
 // PORT HARCOURT CHAMBER HOME PAGE
 // ======================================
-
 // MOBILE NAVIGATION
 const menuButton = document.querySelector("#menu-button");
 const mainNav = document.querySelector("#main-nav");
@@ -152,8 +151,6 @@ function displayForecast(data) {
         </div>
     `;
 }
-
-
 // ======================================
 // BUSINESS SPOTLIGHTS
 // ======================================
@@ -197,8 +194,6 @@ async function getSpotlights() {
         console.error("Spotlight error:", error);
     }
 }
-
-
 // DISPLAY BUSINESS CARDS
 function displaySpotlights(members) {
 
@@ -240,11 +235,8 @@ function displaySpotlights(members) {
 
     }).join("");
 }
-
-
 // ======================================
 // INITIALIZE HOME PAGE
 // ======================================
-
 getWeather();
 getSpotlights();
