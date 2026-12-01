@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore music theory, instrument skills, and vocal training with Music Academy's practical learning resources.">
+    <meta name="author" content="Boma Richards Ojugba">
+
+    <meta property="og:title" content="Learning Centre | Music Academy">
+    <meta property="og:description" content="Develop your musical knowledge and skills with Music Academy.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/music-academy-hero.webp">
+
+    <title>Learning Centre | Music Academy</title>
+
+    <link rel="icon" href="images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/navigation.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                &#119070; Music Academy
+            </a>
+
+            <button id="menu-button" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="primary-navigation">
+                <span class="menu-icon">&#9776;</span>
+            </button>
+
+            <nav id="primary-navigation">
+                <a href="index.html">Home</a>
+                <a href="library.html">Music Library</a>
+                <a href="learning.html" class="active" aria-current="page">
+                    Learning Centre
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-intro">
+            <h1>Your Musical Journey Starts Here</h1>
+            <p>
+                Develop your understanding of music, improve your skills,
+                and discover the joy of learning and performing.
+            </p>
+        </section>
+
+        <section class="learning-section" id="music-theory">
+            <div class="learning-content">
+                <h2>Music Theory</h2>
+                <p>
+                    Music theory helps us understand how music works.
+                    It provides the foundation for reading, writing,
+                    interpreting, and creating music.
+                </p>
+
+                <h3>What You Will Learn</h3>
+                <ul>
+                    <li>Musical notes and the staff</li>
+                    <li>Treble and bass clefs</li>
+                    <li>Scales, intervals, and key signatures</li>
+                    <li>Rhythm, beats, and time signatures</li>
+                </ul>
+
+                <p>
+                    Start by learning to recognize musical notes and
+                    understanding how they relate to one another.
+                </p>
+
+                <a href="library.html" class="button">
+                    Explore Theory Resources
+                </a>
+            </div>
+        </section>
+
+        <section class="learning-section" id="instruments">
+            <div class="learning-content">
+                <h2>Musical Instruments</h2>
+                <p>
+                    Learning an instrument is a practical way to develop
+                    musical understanding, coordination, creativity,
+                    and confidence.
+                </p>
+
+                <h3>Explore Different Instruments</h3>
+                <ul>
+                    <li>Piano and keyboard</li>
+                    <li>Guitar and string instruments</li>
+                    <li>Violin and orchestral instruments</li>
+                    <li>Handbells and other musical instruments</li>
+                </ul>
+
+                <p>
+                    Begin with the instrument that interests you.
+                    Consistent practice and proper technique will help
+                    you make steady progress.
+                </p>
+
+                <a href="library.html" class="button">
+                    Explore Instrument Resources
+                </a>
+            </div>
+        </section>
+
+        <section class="learning-section" id="vocal-training">
+            <div class="learning-content">
+                <h2>Vocal Training</h2>
+                <p>
+                    Your voice is an instrument. Vocal training helps
+                    you develop control, improve your tone, and sing
+                    with confidence.
+                </p>
+
+                <h3>Develop Your Singing Skills</h3>
+                <ul>
+                    <li>Breathing and breath control</li>
+                    <li>Vocal warm-ups</li>
+                    <li>Pitch accuracy and ear training</li>
+                    <li>Vocal range and expression</li>
+                </ul>
+
+                <p>
+                    Healthy singing begins with proper breathing,
+                    good posture, and regular practice. Avoid forcing
+                    your voice beyond its comfortable range.
+                </p>
+
+                <a href="library.html" class="button">
+                    Explore Vocal Resources
+                </a>
+            </div>
+        </section>
+
+        <section class="enrollment-section">
+            <h2>Start Your Learning Journey</h2>
+            <p>
+                Tell us a little about your musical interests
+                and what you would like to learn.
+            </p>
+
+            <form action="form-action.html" method="get" class="enrollment-form">
+
+                <label for="student-name">Full Name</label>
+                <input type="text" id="student-name" name="name"
+                    autocomplete="name" required>
+
+                <label for="student-email">Email Address</label>
+                <input type="email" id="student-email" name="email"
+                    autocomplete="email" required>
+
+                <label for="learning-interest">What would you like to learn?</label>
+                <select id="learning-interest" name="interest" required>
+                    <option value="">Select an area</option>
+                    <option value="Music Theory">Music Theory</option>
+                    <option value="Instruments">Musical Instruments</option>
+                    <option value="Vocal Training">Vocal Training</option>
+                    <option value="General Music">General Music</option>
+                </select>
+
+                <label for="experience-level">Your Experience Level</label>
+                <select id="experience-level" name="level" required>
+                    <option value="">Select your level</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+
+                <label for="learning-goal">What do you hope to achieve?</label>
+                <textarea id="learning-goal" name="goal"
+                    rows="5" required></textarea>
+
+                <button type="submit" class="button">
+                    Submit Application
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Music Academy</p>
+        <p><a href="attributions.html">Attributions</a></p>
+    </footer>
+
+</body>
+</html>

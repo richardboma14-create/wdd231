@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding Musical Notes",
+    "category": "Music Theory",
+    "difficulty": "Beginner",
+    "duration": "15 minutes",
+    "description": "Learn the musical alphabet, note names, and how notes are arranged on the staff."
+  },
+  {
+    "id": 2,
+    "title": "Reading the Treble Clef",
+    "category": "Music Theory",
+    "difficulty": "Beginner",
+    "duration": "20 minutes",
+    "description": "Understand the treble clef and identify notes on its lines and spaces."
+  },
+  {
+    "id": 3,
+    "title": "Reading the Bass Clef",
+    "category": "Music Theory",
+    "difficulty": "Beginner",
+    "duration": "20 minutes",
+    "description": "Explore the bass clef and learn how lower musical notes are written."
+  },
+  {
+    "id": 4,
+    "title": "Major and Minor Scales",
+    "category": "Music Theory",
+    "difficulty": "Intermediate",
+    "duration": "25 minutes",
+    "description": "Discover the structure of major and minor scales and how they create different musical sounds."
+  },
+  {
+    "id": 5,
+    "title": "Understanding Key Signatures",
+    "category": "Music Theory",
+    "difficulty": "Intermediate",
+    "duration": "25 minutes",
+    "description": "Learn how sharps and flats work together to establish the key of a musical composition."
+  },
+  {
+    "id": 6,
+    "title": "Introduction to the Piano",
+    "category": "Instruments",
+    "difficulty": "Beginner",
+    "duration": "30 minutes",
+    "description": "Identify piano keys, understand their arrangement, and play simple musical patterns."
+  },
+  {
+    "id": 7,
+    "title": "Learning the Guitar",
+    "category": "Instruments",
+    "difficulty": "Beginner",
+    "duration": "30 minutes",
+    "description": "Explore guitar strings, basic chords, and simple techniques for beginners."
+  },
+  {
+    "id": 8,
+    "title": "Introduction to Handbells",
+    "category": "Instruments",
+    "difficulty": "Beginner",
+    "duration": "20 minutes",
+    "description": "Learn how handbells work and discover basic techniques for producing clear musical tones."
+  },
+  {
+    "id": 9,
+    "title": "Understanding the Violin",
+    "category": "Instruments",
+    "difficulty": "Intermediate",
+    "duration": "35 minutes",
+    "description": "Explore violin parts, bow technique, posture, and basic playing principles."
+  },
+  {
+    "id": 10,
+    "title": "Daily Vocal Warm-ups",
+    "category": "Vocal Training",
+    "difficulty": "Beginner",
+    "duration": "10 minutes",
+    "description": "Prepare your voice with gentle breathing, humming, and vocal exercises."
+  },
+  {
+    "id": 11,
+    "title": "Breath Control for Singers",
+    "category": "Vocal Training",
+    "difficulty": "Beginner",
+    "duration": "15 minutes",
+    "description": "Develop steady breathing techniques to support healthy and controlled singing."
+  },
+  {
+    "id": 12,
+    "title": "Developing Vocal Range",
+    "category": "Vocal Training",
+    "difficulty": "Intermediate",
+    "duration": "20 minutes",
+    "description": "Explore safe exercises that help singers develop flexibility and vocal range."
+  },
+  {
+    "id": 13,
+    "title": "Sight-Singing Practice",
+    "category": "Music Practice",
+    "difficulty": "Intermediate",
+    "duration": "20 minutes",
+    "description": "Practice reading musical notation and singing notes accurately without hearing them first."
+  },
+  {
+    "id": 14,
+    "title": "Rhythm and Timing",
+    "category": "Music Practice",
+    "difficulty": "Beginner",
+    "duration": "15 minutes",
+    "description": "Improve rhythmic accuracy by exploring beats, rests, and simple time signatures."
+  },
+  {
+    "id": 15,
+    "title": "Ear Training Exercises",
+    "category": "Music Practice",
+    "difficulty": "Intermediate",
+    "duration": "25 minutes",
+    "description": "Develop musical listening skills by identifying intervals, pitches, and melodic patterns."
+  }
+]
